@@ -1,0 +1,6 @@
+{
+  "name": "¡Mic, mic! Desert Chase 3D",
+  "description": "Juego 3D de acción y carreras infinitas estilo dibujos animados inspirado en el Correcaminos y el Coyote, con trampas ACME, turbo ¡Mic, mic! y audio procedural.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

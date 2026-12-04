@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+    background-color: #29a8df;
+    font-family: 'Fredoka', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-cartoon {
+  font-family: 'Bangers', 'Fredoka', cursive, sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-stroke-dark {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 4px #1d120c;
+  text-shadow: 0 4px 0 #1d120c;
+}
+
+.text-stroke-sm {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2.5px #1d120c;
+  text-shadow: 0 2px 0 #1d120c;
+}
+
+.cartoon-card {
+  background-color: #fff6dc;
+  border: 4px solid #1d120c;
+  box-shadow: 0 8px 0 #1d120c;
+}
+
+.cartoon-btn {
+  border: 3px solid #1d120c;
+  box-shadow: 0 5px 0 #1d120c;
+  transition: transform 90ms ease, box-shadow 90ms ease, filter 90ms ease;
+}
+
+.cartoon-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 #1d120c;
+}
+
+.cartoon-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #1d120c;
+}
